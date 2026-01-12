@@ -55,6 +55,8 @@ The [Elsa overview](https://github.com/ucsd-progsys/elsa#overview) is a useful r
 for the kinds of things you can do with Elsa, which mostly break down into "define named lambda terms" (using `let`)
 and "verify lambda reductions" (using sequences of terms separated by arrows like `=b>`).
 
+(**Elsa version note:** We are using Elsa 0.2.2.0 instead of the newer 0.3.0.0. Features like `conf` are not available. The [online demo](https://elsa.goto.ucsd.edu/index.html) also uses 0.2.2.0.)
+
 The assignment is in the files:
 
 1. `tests/01_bool.lc`
