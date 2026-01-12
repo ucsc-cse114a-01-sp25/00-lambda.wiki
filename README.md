@@ -1,40 +1,46 @@
 # Assignment 0: Lambda Calculus (145 points)
 
-## Submission Instructions
+## Getting started
 
-To submit your code, first commit and push your repository to GitHub.
+### GitHub Classroom
+
+Assignments will be distributed through GitHub Classroom. You will receive an invite link for `00-lambda` on the course Zulip. Once you accept the invitation, a private repository for your assignment will be created automatically. The repository name typically follows
+the format `<assignment-name>-<github-name>` (for example, `00-lambda-kmill`). You can always find the link to your private repository by clicking on the GitHub Classroom link again.
+
+### Environment
+
+In this course, the centerpiece of your Haskell development environment will be a tool called *Stack*. Stack is a command-line tool for building Haskell software projects and managing their dependencies.  All of the assignments in CSE114A are structured as Stack projects, and you need Stack so that you can compile, run, and test your code.
+
+Your TAs will help you during discussion sections to get your development environments set up.
+
+#### Local installation
+
+Install Stack by one of the following methods. Note that there are directions for Linux, MacOS, and Windows; make sure you follow the correct ones.
+
+- (Recommended) Install GHCup. This program manages your Haskell toolchain for you (similar to `rustup` for Rust). During installation it asks you a number of questions; you can safely accept the default options. You may need to explicitly install `stack`, which you can do interactively using `ghcup tui`. https://www.haskell.org/ghcup/
+- Or: Install Stack directly: https://tinyurl.com/stackinstall
+- Or: Use the CSE 114A Dev Container if you run into trouble (uses VS Code and Docker):
+  https://github.com/UCSC-CSE-114A/cs114a-devcontainer/wiki/README
+
+Try running `stack --version` at the command line. If you see a version number, then you have a basic setup.
+
+Next, at the top level of your cloned `00-lambda` repository, run `stack build` at the command line. Running `stack build` for the first time **will take several minutes** and will download, compile, and install a bunch of stuff. When `stack build` is done, it will show a message that starts with `Installing executable hw0`. Once you see this, you know everything is working.
+
+#### Codespaces
+
+You can use Github Codespaces as your development environment. If you do, please create a Codespace **from your private repository** and push your code changes there as you work. **DO NOT** create a Codespace from the public assignment repository.
+
+To create Codespaces: 1. Go to your private repository’s GitHub page. 2. Click Code -> Codespaces -> Create codespace on main.
+
+## Submission Instructions
 
 You must include at the top level of your assignment repository a file called `INTEGRITY.md` that gives credit to all sources you used while working on the assignment. So that you have an idea of the level of detail that is expected, we have provided an [example `INTEGRITY.md` file](https://ucsc-cse-114a.github.io/spring25/static_files/INTEGRITY.example.md). Thorough citation is the way to avoid running afoul of accusations of misconduct.
 
-When you have completed the assignment, submit your files to the autograder using `autograder-py`, which is the autograder's command-line client program (or "autograder client" for short).
+Make sure all of your files are pushed to your GitHub repository before submitting.
 
-You may already have the autograder client installed if you've used it in other classes.  If not, install it by running the following command from the command line:
+To make a submission, go to the assignment on Gradescope and use GitHub as a submission method. This will run an autograder within a few minutes and give feedback. You may re-submit an unlimited number of times before the submission deadline.
 
-```shell
-$ pip3 install autograder-py
-```
-
-(The `$` above is not part of the command; it just indicates that the command should be run at the command line.  We use this same convention throughout this assignment description.)
-
-You need to have Python installed on your system to use the autograder client. If you are using the [CSE 114A Dev Container](https://github.com/UCSC-CSE-114A/cs114a-devcontainer), the autograder client is already installed.
-
-To submit code to the autograder, you will need to specify some configuration settings at the command line.
-
-Submit your code by running the following command from the command line when at the top level of your repository:
-
-```shell
-$ python3 -m autograder.run.submit INTEGRITY.md tests/* --user <email> --pass <password> --course <course>
-```
-
-where
-
-  * `<email>` is your UCSC email address;
-  * `<password>` is your autograder password (*not* your UCSC Blue or Gold password -- your autograder password is specific to the autograder, and you should receive an email with your own password);
-  * and `<course>` is an identifier specific to this course and section, which you can find on the Canvas assignment description for this assignment.
-
-Running this command will submit your code to the autograder for evaluation and print out the results. Have patience -- it might take a minute or two to see output from the autograder. You can submit as many times as you like before the deadline, and only the last submission will be counted.
-
-The autograder client has other commands that you can use to interact with the autograder. In particular, you can run `python3 -m autograder.run.peek` to see the results of your last submission, and `python3 -m autograder.run.history` to see the results of all your submissions. Refer to the [autograder client documentation](https://github.com/edulinq/autograder-py/blob/main/README.md#commands-for-students) for more information.
+Note: you can run the tests and view the results by running `stack test` locally.
 
 ## Overview
 
