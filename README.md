@@ -24,7 +24,7 @@ Install Stack by one of the following methods. Note that there are directions fo
 
 Try running `stack --version` at the command line. If you see a version number, then you have a basic setup.
 
-Next, at the top level of your cloned `00-lambda` repository, run `stack build` at the command line. Running `stack build` for the first time **will take several minutes** and will download, compile, and install a bunch of stuff. When `stack build` is done, it will show a message that starts with `Installing executable hw0`. Once you see this, you know everything is working.
+Next, at the top level of your cloned assignment repository, run `stack build` at the command line. Running `stack build` for the first time **will take several minutes** and will download, compile, and install a bunch of stuff. When `stack build` is done, it will show a message that starts with `Installing executable hw0`. Once you see this, you know everything is working.
 
 #### Codespaces
 
