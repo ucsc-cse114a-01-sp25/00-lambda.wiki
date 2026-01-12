@@ -32,6 +32,8 @@ You can use Github Codespaces as your development environment. If you do, please
 
 To create Codespaces: 1. Go to your private repository’s GitHub page. 2. Click Code -> Codespaces -> Create codespace on main.
 
+You can open the Codespaces terminal and and run the `stack build` command like above to test your environment.
+
 ## Submission Instructions
 
 You must include at the top level of your assignment repository a file called `INTEGRITY.md` that gives credit to all sources you used while working on the assignment. So that you have an idea of the level of detail that is expected, we have provided an [example `INTEGRITY.md` file](https://ucsc-cse-114a.github.io/spring25/static_files/INTEGRITY.example.md). Thorough citation is the way to avoid running afoul of accusations of misconduct.
