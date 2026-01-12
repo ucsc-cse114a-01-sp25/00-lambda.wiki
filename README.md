@@ -42,7 +42,7 @@ Make sure all of your files are pushed to your GitHub repository before submitti
 
 To make a submission, go to the assignment on Gradescope and use GitHub as a submission method. This will run an autograder within a few minutes and give feedback. You may re-submit an unlimited number of times before the submission deadline.
 
-Note: you can run the tests and view the results by running `stack test` locally.
+*Note:* You can run `stack test` locally to see autograder results before submission.
 
 ## Overview
 
