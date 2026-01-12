@@ -17,7 +17,7 @@ Your TAs will help you during discussion sections to get your development enviro
 
 Install Stack by one of the following methods. Note that there are directions for Linux, MacOS, and Windows; make sure you follow the correct ones.
 
-- (Recommended) Install GHCup. This program manages your Haskell toolchain for you (similar to `rustup` for Rust). During installation it asks you a number of questions; you can safely accept the default options. You may need to explicitly install `stack`, which you can do interactively using `ghcup tui`. https://www.haskell.org/ghcup/
+- *(Recommended)* Install GHCup. This program manages your Haskell toolchain for you (similar to `rustup` for Rust). During installation it asks you a number of questions; you can safely accept the default options. You may need to explicitly install `stack`, which you can do interactively using `ghcup tui`. https://www.haskell.org/ghcup/
 - Or: Install Stack directly: https://tinyurl.com/stackinstall
 - Or: Use the CSE 114A Dev Container if you run into trouble (uses VS Code and Docker):
   https://github.com/UCSC-CSE-114A/cs114a-devcontainer/wiki/README
